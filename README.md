@@ -113,7 +113,7 @@ On the data management side, the application implements **server-side pagination
 ## 📁 Repository Structure
 
 ```text
-somaca_radar_ai/
+somaca_radar/
 ├── app/
 │   ├── incident_analysis/
 │   ├── tests/
@@ -144,8 +144,8 @@ You'll need a compatible version of **Python**, **Node.js and npm**, and **Postg
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/salma-akhouad/somaca_radar_ai.git
-cd somaca_radar_ai
+git clone https://github.com/salma-akhouad/somaca_radar.git
+cd somaca_radar
 ```
 
 ### 2. Configure the backend
